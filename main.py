@@ -1,3 +1,3 @@
 import os
 os.makedirs("/output", exist_ok=True)
-open("/output/entry.txt","w").write("Five more minutes and I swear I'll become a morning person, starting tomorrow, which is exactly what I said yesterday at this ungodly beep.")
+open("/output/entry.txt","w").write("Snooze me once and I won't tell anyone you set me for 6:30 with the full confidence of a 7:45 person wearing 6:30 ambitions.")
